@@ -14,9 +14,9 @@ A modern, professional billing application built with Next.js that helps busines
 - **Mobile Responsive** - Works perfectly on all devices
 - **INR Currency** - Indian Rupee format with proper number formatting
 
-## 🚀 Quick Start
+## 🚀 Intern Details
 
-### Prerequisites
-
-- Node.js 18+ installed on your system
-- npm or yarn package manager
+### Candidate Name: Shivam Mishra
+### Selected For: Software Development
+### Organization: Codtech IT Solutions Private Limited
+### Intern ID: CITS4141
